@@ -8,35 +8,63 @@ All colors MUST be HSL.
 
 @layer base {
   :root {
-    --background: 0 0% 100%;
-    --foreground: 222.2 84% 4.9%;
+    /* UNIT MODE Design System - Military Tactical Aesthetic */
+    --background: 220 15% 6%;
+    --foreground: 60 5% 90%;
 
-    --card: 0 0% 100%;
-    --card-foreground: 222.2 84% 4.9%;
+    --card: 220 15% 8%;
+    --card-foreground: 60 5% 90%;
 
-    --popover: 0 0% 100%;
-    --popover-foreground: 222.2 84% 4.9%;
+    --popover: 220 15% 8%;
+    --popover-foreground: 60 5% 90%;
 
-    --primary: 222.2 47.4% 11.2%;
-    --primary-foreground: 210 40% 98%;
+    /* Tactical Primary - Military Green */
+    --primary: 95 45% 35%;
+    --primary-foreground: 220 15% 6%;
 
-    --secondary: 210 40% 96.1%;
-    --secondary-foreground: 222.2 47.4% 11.2%;
+    /* Secondary - Dark Tactical Gray */
+    --secondary: 220 10% 12%;
+    --secondary-foreground: 60 5% 85%;
 
-    --muted: 210 40% 96.1%;
-    --muted-foreground: 215.4 16.3% 46.9%;
+    /* Muted - Stealth Gray */
+    --muted: 220 8% 15%;
+    --muted-foreground: 60 5% 65%;
 
-    --accent: 210 40% 96.1%;
-    --accent-foreground: 222.2 47.4% 11.2%;
+    /* Accent - Mission Orange */
+    --accent: 25 95% 55%;
+    --accent-foreground: 220 15% 6%;
 
-    --destructive: 0 84.2% 60.2%;
-    --destructive-foreground: 210 40% 98%;
+    /* Destructive - Alert Red */
+    --destructive: 0 85% 60%;
+    --destructive-foreground: 60 5% 95%;
 
-    --border: 214.3 31.8% 91.4%;
-    --input: 214.3 31.8% 91.4%;
-    --ring: 222.2 84% 4.9%;
+    /* Borders - Tactical Lines */
+    --border: 220 8% 20%;
+    --input: 220 8% 18%;
+    --ring: 95 45% 35%;
 
-    --radius: 0.5rem;
+    /* Success - Mission Complete Green */
+    --success: 120 60% 45%;
+    --success-foreground: 220 15% 6%;
+
+    /* Warning - Caution Yellow */
+    --warning: 45 90% 60%;
+    --warning-foreground: 220 15% 6%;
+
+    /* Tactical Gradients */
+    --gradient-tactical: linear-gradient(135deg, hsl(220 15% 6%), hsl(220 12% 8%));
+    --gradient-mission: linear-gradient(135deg, hsl(95 45% 35%), hsl(95 50% 40%));
+    --gradient-alert: linear-gradient(135deg, hsl(25 95% 55%), hsl(25 85% 50%));
+
+    /* Shadows - Command Center */
+    --shadow-tactical: 0 8px 32px -8px hsl(220 15% 0% / 0.4);
+    --shadow-mission: 0 0 30px hsl(95 45% 35% / 0.3);
+    --shadow-glow: 0 0 20px hsl(95 60% 50% / 0.4);
+
+    /* Animations */
+    --transition-tactical: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+
+    --radius: 0.375rem;
 
     --sidebar-background: 0 0% 98%;
 
